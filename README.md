@@ -1,0 +1,1 @@
+The following agent uses Bigquery as its knowledge base and data store, Uses vertex AI as its generative AI model and is hosted on Google Cloud on Cloud Run as its deployment tool and Google Build as its base to host the source code. Whoever needs this Agent and wants to modify it for research and build upon it, Feel free to use it.
